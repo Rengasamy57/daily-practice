@@ -1,0 +1,14 @@
+# daily-practice
+
+30-day daily practice. 2 Dec 2026 to 1 Jan 2027.
+
+One small thing every day. No big project. Just show up daily.
+
+## Plan
+- Python - small programs
+- SQL - one query a day
+- AWS Cloud Practitioner (CLF-C02) - one concept a day
+- Everyday computer / support basics
+
+## Days
+- Day 01 (2026-12-02) - Python: sum and average of a list - `day-01.py`
