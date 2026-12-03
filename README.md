@@ -12,3 +12,4 @@ One small thing every day. No big project. Just show up daily.
 
 ## Days
 - Day 01 (2026-12-02) - Python: sum and average of a list - `day-01.py`
+- Day 02 (2026-12-03) - SQL: students scoring above 80 - `day-02.sql`
