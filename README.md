@@ -14,3 +14,4 @@ One small thing every day. No big project. Just show up daily.
 - Day 01 (2026-12-02) - Python: sum and average of a list - `day-01.py`
 - Day 02 (2026-12-03) - SQL: students scoring above 80 - `day-02.sql`
 - Day 03 (2026-12-04) - AWS: Shared Responsibility Model - `day-03.md`
+- Day 04 (2026-12-05) - Python: largest of three numbers - `day-04.py`
