@@ -16,3 +16,4 @@ One small thing every day. No big project. Just show up daily.
 - Day 03 (2026-12-04) - AWS: Shared Responsibility Model - `day-03.md`
 - Day 04 (2026-12-05) - Python: largest of three numbers - `day-04.py`
 - Day 05 (2026-12-06) - SQL: top 3 scorers with ORDER BY and LIMIT - `day-05.sql`
+- Day 06 (2026-12-07) - AWS: Regions and Availability Zones - `day-06.md`
