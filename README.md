@@ -18,3 +18,4 @@ One small thing every day. No big project. Just show up daily.
 - Day 05 (2026-12-06) - SQL: top 3 scorers with ORDER BY and LIMIT - `day-05.sql`
 - Day 06 (2026-12-07) - AWS: Regions and Availability Zones - `day-06.md`
 - Day 07 (2026-12-08) - Python: check if a word is a palindrome - `day-07.py`
+- Day 08 (2026-12-09) - SQL: average marks per subject with GROUP BY - `day-08.sql`
