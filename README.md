@@ -23,3 +23,4 @@ One small thing every day. No big project. Just show up daily.
 - Day 10 (2026-12-11) - Python: count vowels in a sentence - `day-10.py`
 - Day 11 (2026-12-12) - SQL: student department with INNER JOIN - `day-11.sql`
 - Day 12 (2026-12-13) - AWS: IAM basics (users, groups, roles, policies) - `day-12.md`
+- Day 13 (2026-12-14) - Python: count even and odd numbers in a list - `day-13.py`
