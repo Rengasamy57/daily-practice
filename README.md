@@ -24,3 +24,4 @@ One small thing every day. No big project. Just show up daily.
 - Day 11 (2026-12-12) - SQL: student department with INNER JOIN - `day-11.sql`
 - Day 12 (2026-12-13) - AWS: IAM basics (users, groups, roles, policies) - `day-12.md`
 - Day 13 (2026-12-14) - Python: count even and odd numbers in a list - `day-13.py`
+- Day 14 (2026-12-15) - SQL: all students with LEFT JOIN - `day-14.sql`
