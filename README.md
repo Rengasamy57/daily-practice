@@ -28,3 +28,4 @@ One small thing every day. No big project. Just show up daily.
 - Day 15 (2026-12-16) - AWS: EC2 basics - `day-15.md`
 - Day 16 (2026-12-17) - Python: check if a number is prime - `day-16.py`
 - Day 17 (2026-12-18) - SQL: departments with more than 1 student using HAVING - `day-17.sql`
+- Day 18 (2026-12-19) - AWS: Lambda basics (serverless) - `day-18.md`
