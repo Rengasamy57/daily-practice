@@ -31,3 +31,4 @@ One small thing every day. No big project. Just show up daily.
 - Day 18 (2026-12-19) - AWS: Lambda basics (serverless) - `day-18.md`
 - Day 19 (2026-12-20) - Python: factorial of a number - `day-19.py`
 - Day 20 (2026-12-21) - SQL: second highest marks with subquery - `day-20.sql`
+- Day 21 (2026-12-22) - AWS: Amazon VPC basics - `day-21.md`
