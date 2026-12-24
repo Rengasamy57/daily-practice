@@ -33,3 +33,4 @@ One small thing every day. No big project. Just show up daily.
 - Day 20 (2026-12-21) - SQL: second highest marks with subquery - `day-20.sql`
 - Day 21 (2026-12-22) - AWS: Amazon VPC basics - `day-21.md`
 - Day 22 (2026-12-23) - Python: Fibonacci series - `day-22.py`
+- Day 23 (2026-12-24) - SQL: grade with CASE - `day-23.sql`
