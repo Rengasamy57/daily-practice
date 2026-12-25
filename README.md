@@ -34,3 +34,4 @@ One small thing every day. No big project. Just show up daily.
 - Day 21 (2026-12-22) - AWS: Amazon VPC basics - `day-21.md`
 - Day 22 (2026-12-23) - Python: Fibonacci series - `day-22.py`
 - Day 23 (2026-12-24) - SQL: grade with CASE - `day-23.sql`
+- Day 24 (2026-12-25) - AWS: Amazon RDS basics - `day-24.md`
