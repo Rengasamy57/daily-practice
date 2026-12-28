@@ -37,3 +37,4 @@ One small thing every day. No big project. Just show up daily.
 - Day 24 (2026-12-25) - AWS: Amazon RDS basics - `day-24.md`
 - Day 25 (2026-12-26) - Python: remove duplicates from a list - `day-25.py`
 - Day 26 (2026-12-27) - SQL: students with marks between 60 and 80 using BETWEEN - `day-26.sql`
+- Day 27 (2026-12-28) - AWS: Amazon CloudWatch basics - `day-27.md`
