@@ -40,3 +40,4 @@ One small thing every day. No big project. Just show up daily.
 - Day 27 (2026-12-28) - AWS: Amazon CloudWatch basics - `day-27.md`
 - Day 28 (2026-12-29) - Python: second largest number in a list - `day-28.py`
 - Day 29 (2026-12-30) - SQL: names starting with A using LIKE - `day-29.sql`
+- Day 30 (2026-12-31) - AWS: Amazon Route 53 basics - `day-30.md`
